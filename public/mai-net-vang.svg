@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300" fill="none" stroke="#b0732b" stroke-width="1.6" stroke-linecap="round">
+ <defs>
+ <path id="petal" d="M0 0C-29-13-15-39 0-30C16-40 28-13 0 0ZM0-3L-5-18M0-3L5-18M0-3V-21"/>
+ <g id="b"><use href="#petal"/><use href="#petal" transform="rotate(72)"/><use href="#petal" transform="rotate(144)"/><use href="#petal" transform="rotate(216)"/><use href="#petal" transform="rotate(288)"/><circle r="5" fill="#b0732b"/></g>
+ </defs>
+ <path d="M-10 277Q36 202 37 178T90 111Q118 95 152 51L207 27M-10 300Q39 238 47 189T97 116Q111 113 155 55L206 29M75 139Q115 132 153 103T242 84L314 42M42 176L23 112L38 36M132 76L120 18L134-4M238 84L282 96"/>
+ <path d="M53 171Q95 157 126 175Q94 190 53 171ZM171 94Q193 48 232 55Q211 85 171 94ZM26 89Q5 68 8 28Q29 56 26 89Z"/>
+ <use href="#b" transform="translate(92 114) rotate(24) scale(1.2)"/><use href="#b" transform="translate(34 46) scale(.7)"/><use href="#b" transform="translate(207 29) scale(.72)"/><use href="#b" transform="translate(240 84) rotate(-28) scale(.63)"/><use href="#b" transform="translate(40 192) scale(.66)"/>
+ <ellipse cx="317" cy="40" rx="8" ry="5" transform="rotate(-30 317 40)"/><ellipse cx="286" cy="97" rx="6" ry="4"/>
+</svg>

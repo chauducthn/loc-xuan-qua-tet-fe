@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 276">
+ <defs>
+  <radialGradient id="r" cx=".34" cy=".31" r=".7"><stop stop-color="#ff7544"/><stop offset=".33" stop-color="#ed3320"/><stop offset=".8" stop-color="#a5140a"/><stop offset="1" stop-color="#640e05"/></radialGradient>
+  <linearGradient id="g"><stop stop-color="#904318"/><stop offset=".25" stop-color="#ffcc58"/><stop offset=".4" stop-color="#fff3b2"/><stop offset=".83" stop-color="#df8f23"/><stop offset="1" stop-color="#873605"/></linearGradient>
+  <pattern id="wood" width="24" height="17" patternUnits="userSpaceOnUse"><path d="M0 2Q5 6 12 2T24 2M0 6Q6 9 12 6T24 6M0 13Q6 17 12 13T24 13" stroke="#ffd184" opacity=".16" fill="none"/></pattern>
+  <g id="cap"><rect x="41" y="51" width="46" height="14" rx="4" fill="url(#g)"/><rect x="37" y="59" width="54" height="5" rx="2" fill="url(#g)"/><path d="M43 55h42" stroke="#ad5014"/></g>
+  <path id="body" d="M43 63C-8 68-9 150 43 157H85C137 150 136 68 85 63Z"/>
+  <g id="rib"><path d="M45 63C11 72 11 148 45 157M53 63C35 77 35 143 53 157" fill="none" stroke="#780e03" stroke-width="4"/><path d="M46 63C12 72 12 148 46 157M54 63C36 77 36 143 54 157" fill="none" stroke="url(#g)" stroke-width="2"/></g>
+ </defs>
+ <path d="M64 0V211" stroke="#9a2410" stroke-width="5"/><path d="M63 0V207" stroke="#ffa337" stroke-dasharray="3 2"/>
+ <circle cx="64" cy="43" r="8" fill="url(#g)"/>
+ <use href="#body" fill="url(#r)"/><use href="#body" fill="url(#wood)"/>
+ <use href="#rib"/><use href="#rib" transform="translate(128) scale(-1 1)"/>
+ <use href="#cap"/><use href="#cap" transform="translate(0 220) scale(1 -1)"/>
+ <g fill="url(#g)" stroke="#992f0c"><path d="M64 84Q76 91 71 101Q91 93 88 112Q84 121 74 117Q81 136 64 132Q47 137 54 117Q30 123 41 103Q44 99 57 102Q52 90 64 84Z"/><circle cx="64" cy="110" r="6" fill="#d83415"/><circle cx="64" cy="186" r="11"/></g>
+ <path d="M58 201L51 263Q64 269 77 263L70 201Z" fill="url(#r)"/>
+ <path d="M60 206L55 262M63 206L61 265M66 206L68 265M68 206L73 262" stroke="#ff9443" fill="none"/>
+ <rect x="56" y="198" width="16" height="8" rx="3" fill="url(#g)"/>
+</svg>
